@@ -40,8 +40,5 @@ Desarrollo aplicaciones web modernas, Progressive Web Apps (PWAs) y soluciones d
 
 ---
 
-### 📊 Estadísticas de GitHub
-
-![Estadísticas de Nícola](https://github-readme-stats.vercel.app/api?username=lassonico&show_icons=true&theme=tokyonight&hide_border=true)## Hi there 👋
 
 
