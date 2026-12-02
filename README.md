@@ -4,7 +4,7 @@
 
 Desarrollo aplicaciones web modernas, Progressive Web Apps (PWAs) y soluciones digitales enfocadas en rendimiento, diseño responsivo *mobile-first* y conversión comercial. Me especializo en llevar productos desde el diseño de interfaz hasta el despliegue en producción.
 
-- 📍 **Ubicación:** Neiva, Huila, Colombia (Disponible para trabajo remoto y/o presencial)
+- 📍 **Ubicación:** Neiva, Huila, Colombia (Disponible para trabajo remoto y/o presencial o traslado)
 - 💼 **Enfoque actual:** Ecosistema React, Tailwind CSS y arquitecturas frontend escalables
 - 📫 **Contacto:** [sionvmx@gmail.com](mailto:sionvmx@gmail.com) | [LinkedIn](https://linkedin.com/in/nícola-andres-lasso-rodriguez)
 
