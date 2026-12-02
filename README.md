@@ -6,9 +6,7 @@ Desarrollo aplicaciones web modernas, Progressive Web Apps (PWAs) y soluciones d
 
 - 📍 **Ubicación:** Neiva, Huila, Colombia (Disponible para trabajo remoto)
 - 💼 **Enfoque actual:** Ecosistema React, Tailwind CSS y arquitecturas frontend escalables
-- 📫 **Contacto:** [sionvmx@gmail.com](mailto:sionvmx@gmail.com) | [LinkedIn](https://linkedin.com/in/TU-USUARIO-AQUI)
-
----
+- 📫 **Contacto:** [sionvmx@gmail.com](mailto:sionvmx@gmail.com) | [LinkedIn](https://linkedin.com/in/nícola-andrés-lasso-rodriguez)
 
 ### 🛠️ Stack Tecnológico
 
@@ -32,10 +30,10 @@ Desarrollo aplicaciones web modernas, Progressive Web Apps (PWAs) y soluciones d
 
 | Proyecto | Descripción | Tecnologías | Enlaces |
 | :--- | :--- | :--- | :--- |
-| **GoPalermo** | Plataforma de domicilios y comercio local (arquitectura PWA) diseñada para conectar negocios y clientes en tiempo real. | React, Tailwind CSS, PWA, Cloudflare | [Demo](TU-LINK-AQUI) · [Código](TU-LINK-AQUI) |
-| **Fresas Victoria** | Catálogo digital *dark-mode* y sistema de pedidos directos a WhatsApp con vista detallada de productos. | HTML5, CSS3, JavaScript (ES6+) | [Demo](TU-LINK-AQUI) · [Código](TU-LINK-AQUI) |
-| **Country Burger** | Menú web interactivo con navegación lateral por categorías, carga diferida (*lazy loading*) y modales de producto. | HTML5, CSS3, JavaScript | [Demo](TU-LINK-AQUI) · [Código](TU-LINK-AQUI) |
-| **Huila Digit-All** | Sitio web corporativo con animaciones al hacer scroll y mockup 3D en CSS puro. | HTML5, CSS3, Vanilla JS | [Demo](TU-LINK-AQUI) · [Código](TU-LINK-AQUI) |
+| **GoPalermo** | Plataforma de domicilios y comercio local (arquitectura PWA) diseñada para conectar negocios y clientes en tiempo real. | React, Tailwind CSS, PWA, Cloudflare | [Demo](https://app.domipalermo.com) · [Código](https://github.com/lassonico/gopa) |
+| **Fresas Victoria** | Catálogo digital *dark-mode* y sistema de pedidos directos a WhatsApp con vista detallada de productos. | HTML5, CSS3, JavaScript (ES6+) | [Demo](https://fresasvictoria.netlify.app) · [Código](https://github.com/lassonico/Fresas-Victoria) |
+| **Country Burger** | Menú web interactivo con navegación lateral por categorías, carga diferida (*lazy loading*) y modales de producto. | HTML5, CSS3, JavaScript | [Demo](https://countryburger.netlify.app) · [Código](https://github.com/lassonico/country-palermo) |
+| **Huila Digit-All** | Sitio web corporativo con animaciones al hacer scroll y mockup 3D en CSS puro. | HTML5, CSS3, Vanilla JS | [Demo](https://huiladigitall.netlify.app) · [Código](https://github.com/lassonico/Huila-DigitAll) |
 | **Proactivo Soluciones** | Landing page optimizada para captación de leads y campañas de rendimiento. | HTML5, CSS3, JavaScript, Netlify | [Demo](https://proactividad.netlify.app) |
 
 ---
