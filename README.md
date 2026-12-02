@@ -31,7 +31,7 @@ Desarrollo aplicaciones web modernas, Progressive Web Apps (PWAs) y soluciones d
 | Proyecto | Descripción | Tecnologías | Enlaces |
 | :--- | :--- | :--- | :--- |
 | **GoPalermo** | Plataforma de domicilios y comercio local (arquitectura PWA) diseñada para conectar negocios y clientes en tiempo real. | React, Tailwind CSS, PWA, Cloudflare | [Demo](https://app.domipalermo.com) · [Código](https://github.com/lassonico/gopa) |
-| **Akika** | Landingpage de repostería saludable de Palermo Huila. Catalogo digital y sistema de pedidos y blog optimizado para SEO  | HTML5, CSS3, JavaScript (ES6+) Cloudflre | [web](https://akikareposteria.com) · [Código](https://github.com/lassonico/akika) |
+| **Akika** | Landingpage de repostería saludable de Palermo Huila. Catalogo digital y sistema de pedidos y blog optimizado para SEO  | HTML5, CSS3, JavaScript (ES6+) Cloudflare | [web](https://akikareposteria.com) · [Código](https://github.com/lassonico/akika) |
 | **Fresas Victoria** | Catálogo digital *dark-mode* y sistema de pedidos directos a WhatsApp con vista detallada de productos. | HTML5, CSS3, JavaScript (ES6+) | [Demo](https://fresasvictoria.netlify.app) · [Código](https://github.com/lassonico/Fresas-Victoria) |
 | **Country Burger** | Menú web interactivo con navegación lateral por categorías, carga diferida (*lazy loading*) y modales de producto. | HTML5, CSS3, JavaScript | [Demo](https://countryburger.netlify.app) · [Código](https://github.com/lassonico/country-palermo) |
 | **Huila Digit-All** | Sitio web corporativo con animaciones al hacer scroll y mockup 3D en CSS puro. | HTML5, CSS3, Vanilla JS | [Demo](https://huiladigitall.netlify.app) · [Código](https://github.com/lassonico/Huila-DigitAll) |
